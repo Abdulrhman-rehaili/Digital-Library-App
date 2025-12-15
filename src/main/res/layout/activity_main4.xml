@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".MainActivity4">
+
+   <ImageView
+       android:id="@+id/bookCover"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginTop="2dp"
+       android:layout_marginEnd="20dp"
+       android:onClick="bookCover"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toStartOf="@+id/bookCover2"
+       app:layout_constraintHorizontal_bias="0.213"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent"
+       app:layout_constraintVertical_bias="0.026"
+       app:srcCompat="@drawable/one_1" />
+
+   <ImageView
+       android:id="@+id/bookCover2"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginTop="2dp"
+       android:onClick="bookCover2"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintHorizontal_bias="0.938"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toTopOf="parent"
+       app:layout_constraintVertical_bias="0.026"
+       app:srcCompat="@drawable/two_2" />
+
+   <ImageView
+       android:id="@+id/bookCover3"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginTop="2dp"
+       android:onClick="bookCover3"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintHorizontal_bias="0.061"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toBottomOf="@+id/bookCover"
+       app:layout_constraintVertical_bias="0.054"
+       app:srcCompat="@drawable/three_3" />
+
+   <ImageView
+       android:id="@+id/bookCover4"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginStart="2dp"
+       android:layout_marginTop="2dp"
+       android:layout_marginBottom="200dp"
+       android:onClick="bookCover4"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintHorizontal_bias="0.827"
+       app:layout_constraintStart_toEndOf="@+id/bookCover3"
+       app:layout_constraintTop_toBottomOf="@+id/bookCover2"
+       app:layout_constraintVertical_bias="0.141"
+       app:layout_wrapBehaviorInParent="vertical_only"
+       app:srcCompat="@drawable/four_4" />
+
+   <ImageView
+       android:id="@+id/imageView3"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginTop="2dp"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintHorizontal_bias="0.061"
+       app:layout_constraintStart_toStartOf="parent"
+       app:layout_constraintTop_toBottomOf="@+id/bookCover3"
+       app:layout_constraintVertical_bias="0.216"
+       app:srcCompat="@drawable/five_5" />
+
+   <ImageView
+       android:id="@+id/imageView4"
+       android:layout_width="150dp"
+       android:layout_height="200dp"
+       android:layout_marginStart="2dp"
+       android:layout_marginTop="2dp"
+       android:layout_marginEnd="2dp"
+       android:layout_marginBottom="2dp"
+       app:layout_constraintBottom_toBottomOf="parent"
+       app:layout_constraintEnd_toEndOf="parent"
+       app:layout_constraintHorizontal_bias="0.831"
+       app:layout_constraintStart_toEndOf="@+id/imageView3"
+       app:layout_constraintTop_toBottomOf="@+id/bookCover4"
+       app:layout_constraintVertical_bias="0.216"
+       app:srcCompat="@drawable/end_6" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
